@@ -1,0 +1,15 @@
+{
+  "name": "Jàmbaar – La caisse de l'amicale",
+  "short_name": "Jàmbaar",
+  "description": "Cotisations, caisse et documents de votre amicale, clairs pour tous.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1C2618",
+  "theme_color": "#1C2618",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
