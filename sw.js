@@ -1,7 +1,7 @@
 // Jàmbaar service worker : l'application s'ouvre même avec un réseau faible.
-const CACHE = 'jambaar-v1';
-const SHELL = ['./', 'index.html', 'styles.css?v=1', 'config.js?v=1', 'app.js?v=1',
-  'icons/logo.svg', 'icons/icon.svg', 'icons/icon-192.png', 'manifest.webmanifest'];
+const CACHE = 'jambaar-v2';
+const SHELL = ['./', 'index.html', 'styles.css?v=2', 'config.js?v=2', 'app.js?v=2',
+  'logo.svg', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

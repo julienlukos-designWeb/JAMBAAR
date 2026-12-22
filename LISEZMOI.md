@@ -2,23 +2,19 @@
 
 La caisse de l'amicale, claire pour tous.
 
-## 1. Supabase (la base de données)
+## 1. Supabase : déjà fait
 
-1. Créez un projet Supabase nommé **Jambaar**. Choisissez la région Paris (eu-west-3).
-2. Ouvrez **Authentication › Sign In / Providers › Email** :
-   - laissez **Email** activé ;
-   - **désactivez « Confirm email »**, puis enregistrez.
-   Les comptes utilisent le numéro de téléphone : sans ce réglage, personne ne peut se connecter.
-3. Ouvrez **SQL Editor**, collez tout le fichier **« 1 - Schema Jambaar.sql »**, puis cliquez sur **Run**. Le message attendu est « Success. No rows returned ».
-4. Ouvrez **Project Settings › API** et copiez deux valeurs :
-   - **Project URL** ;
-   - **Publishable key** (ou « anon public »).
+Jàmbaar est installé dans le projet Supabase **MBOOTAAY** (jsicwokgqxvwepwklkxj) :
 
-## 2. Les fichiers de l'application
+- le schéma a été exécuté et testé ;
+- `config.js` est déjà rempli avec l'adresse et la clé publique du projet ;
+- l'inscription Mbootaay est désactivée (sa version d'origine est gardée dans `mb_on_signup_original`) ;
+- les anciennes tables Mbootaay n'ont pas été touchées.
 
-1. Ouvrez **config.js** et collez-y les deux valeurs copiées à l'étape 1.4, à la place de `COLLER_ICI_…`.
-2. Sur GitHub, créez un dépôt **Jambaar** et déposez-y tous les fichiers de ce dossier, y compris le dossier `icons`.
-3. Dans le dépôt, ouvrez **Settings › Pages** et choisissez la branche **main**, dossier **/ (root)**.
+## 2. Mettre l'application en ligne
+
+1. Sur GitHub, créez un dépôt **Jambaar** et déposez-y tous les fichiers de ce dossier.
+2. Dans le dépôt, ouvrez **Settings › Pages** et choisissez la branche **main**, dossier **/ (root)**.
 
 L'adresse de l'application sera : `https://julienlukos-designweb.github.io/Jambaar/`
 

@@ -137,3 +137,8 @@ textarea.inp{min-height:110px;resize:vertical}
 .step::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;flex:none}
 .step .f{flex:1;display:flex;flex-direction:column;gap:8px}
 @media (min-width:600px){ #app{box-shadow:0 0 0 1px #E3DDCC} }
+.pwbox{position:relative}
+.pwbox .inp{padding-right:56px}
+.eye{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;background:transparent;color:inherit;display:grid;place-items:center;border-radius:10px;opacity:.8}
+.eye svg{width:22px;height:22px}
+.install[hidden]{display:none}

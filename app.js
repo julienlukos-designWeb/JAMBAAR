@@ -47,9 +47,12 @@ const I = { // icônes
   doc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>',
   img: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m5 17 5-5 4 4 2-2 3 3"/></svg>',
   wa: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.7-1.2A9 9 0 1 0 12 3Zm0 16.4c-1.4 0-2.8-.4-4-1.1l-.3-.2-2.8.7.8-2.7-.2-.3A7.4 7.4 0 1 1 12 19.4Zm4.1-5.5c-.2-.1-1.3-.7-1.5-.7-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6 6 0 0 1-3-2.6c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.4a.8.8 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.4 4.4 0 0 0 .9 2.3 10 10 0 0 0 3.9 3.4c1.4.6 2 .7 2.7.6.4-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.5-.6Z"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>',
+  eyeOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.2M6.6 6.6A17 17 0 0 0 2 12s3.6 7 10 7a9.6 9.6 0 0 0 4.4-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>',
+  dl: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>',
   check: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>',
 };
-const LOGO = '<img src="icons/logo.svg" alt="Jàmbaar" width="64" height="72">';
+const LOGO = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 72\" width=\"64\" height=\"72\" role=\"img\" aria-label=\"J\u00e0mbaar\"><path d=\"M32 4 L58 13 V34 C58 52 46 63 32 68 C18 63 6 52 6 34 V13 Z\" fill=\"#34502B\"/><defs><clipPath id=\"c\"><path transform=\"translate(5.1 5.8) scale(0.84)\" d=\"M32 4 L58 13 V34 C58 52 46 63 32 68 C18 63 6 52 6 34 V13 Z\"/></clipPath></defs><g clip-path=\"url(#c)\"><g transform=\"translate(8 21) scale(0.62)\"><path d=\"M3 62 L4 41 C4 36 8 33.5 13 32.5 L14.5 28.5 C11.5 26.5 10 22.5 10 18.5 C10 12 15 8 21 8 C26 8 29 11 29.6 15 L30 17.5 L32.6 21.6 L30.6 22.4 C31 23.8 30.6 25.2 29.6 25.6 C29 27.2 27 28.2 25 28.2 L24.4 31 C30.5 32 35.5 34.5 36.6 40 L38 62 Z\" fill=\"#F4F1E8\" stroke=\"#34502B\" stroke-width=\"2.58\" stroke-linejoin=\"round\"/><path d=\"M29.6 14.8 C23 13.8 17 14.8 12.4 17.4 C8.4 17.8 5.8 15.8 6.6 13 C7.6 9.8 13 7.4 19 7 C25 6.6 29.6 7.8 30.6 10.6 C31 12 30.6 13.8 29.6 14.8 Z\" fill=\"#F4F1E8\" stroke=\"#34502B\" stroke-width=\"1.77\" stroke-linejoin=\"round\"/></g><g transform=\"translate(17.5 21) scale(0.62)\"><path d=\"M3 62 L4 41 C4 36 8 33.5 13 32.5 L14.5 28.5 C11.5 26.5 10 22.5 10 18.5 C10 12 15 8 21 8 C26 8 29 11 29.6 15 L30 17.5 L32.6 21.6 L30.6 22.4 C31 23.8 30.6 25.2 29.6 25.6 C29 27.2 27 28.2 25 28.2 L24.4 31 C30.5 32 35.5 34.5 36.6 40 L38 62 Z\" fill=\"#C8962E\" stroke=\"#34502B\" stroke-width=\"2.58\" stroke-linejoin=\"round\"/><path d=\"M29.6 14.8 C23 13.8 17 14.8 12.4 17.4 C8.4 17.8 5.8 15.8 6.6 13 C7.6 9.8 13 7.4 19 7 C25 6.6 29.6 7.8 30.6 10.6 C31 12 30.6 13.8 29.6 14.8 Z\" fill=\"#C8962E\" stroke=\"#34502B\" stroke-width=\"1.77\" stroke-linejoin=\"round\"/></g><g transform=\"translate(27 21) scale(0.62)\"><path d=\"M3 62 L4 41 C4 36 8 33.5 13 32.5 L14.5 28.5 C11.5 26.5 10 22.5 10 18.5 C10 12 15 8 21 8 C26 8 29 11 29.6 15 L30 17.5 L32.6 21.6 L30.6 22.4 C31 23.8 30.6 25.2 29.6 25.6 C29 27.2 27 28.2 25 28.2 L24.4 31 C30.5 32 35.5 34.5 36.6 40 L38 62 Z\" fill=\"#F4F1E8\" stroke=\"#34502B\" stroke-width=\"2.58\" stroke-linejoin=\"round\"/><path d=\"M29.6 14.8 C23 13.8 17 14.8 12.4 17.4 C8.4 17.8 5.8 15.8 6.6 13 C7.6 9.8 13 7.4 19 7 C25 6.6 29.6 7.8 30.6 10.6 C31 12 30.6 13.8 29.6 14.8 Z\" fill=\"#F4F1E8\" stroke=\"#34502B\" stroke-width=\"1.77\" stroke-linejoin=\"round\"/></g></g><path transform=\"translate(5.1 5.8) scale(0.84)\" d=\"M32 4 L58 13 V34 C58 52 46 63 32 68 C18 63 6 52 6 34 V13 Z\" fill=\"none\" stroke=\"#C8962E\" stroke-width=\"2.4\"/></svg>";
 
 /* ---------- état ---------- */
 const S = {
@@ -130,6 +133,23 @@ function amTop(kicker, title, back) {
 }
 function render(html) { $('#app').innerHTML = html; window.scrollTo(0, 0); }
 
+/* ---------- installation sur le téléphone ---------- */
+let installEvt = null;
+const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; bindInstall(); });
+addEventListener('appinstalled', () => { installEvt = null; $$('.install').forEach(b => b.remove()); toast('Jàmbaar est installé sur votre téléphone'); });
+function installHtml() { return isStandalone() ? '' : `<button type="button" class="btn ghost install" hidden>${I.dl} Installer l'application</button>`; }
+function bindInstall() {
+  $$('.install').forEach(b => {
+    b.hidden = isStandalone() || !(installEvt || isIOS());
+    b.onclick = async () => {
+      if (installEvt) { installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === 'accepted') installEvt = null; bindInstall(); return; }
+      sheet('Installer Jàmbaar', `<div class="steps"><div class="step"><p class="f" style="margin:0;display:block">Dans Safari, touchez le bouton <b>Partager</b> (carré avec une flèche vers le haut).</p></div><div class="step"><p class="f" style="margin:0;display:block">Choisissez <b>« Sur l'écran d'accueil »</b>.</p></div><div class="step"><p class="f" style="margin:0;display:block">Touchez <b>Ajouter</b> : l'icône Jàmbaar apparaît avec vos autres applications.</p></div></div>`);
+    };
+  });
+}
+
 /* ---------- authentification ---------- */
 function viewSetup() {
   render(`<div class="dk"><div class="brand">${LOGO}<h1>Jàmbaar</h1><p>Installation à terminer</p></div>
@@ -144,15 +164,18 @@ function viewLogin(mode = 'login') {
     <h2 style="font-size:20px">${reg ? 'Créer mon compte' : 'Me connecter'}</h2>
     ${reg ? `<div class="fld"><label for="nm">Prénom et nom</label><input id="nm" class="inp" autocomplete="name" placeholder="Ex. Awa Diop" required></div>` : ''}
     <div class="fld"><label for="ph">Numéro de téléphone</label><input id="ph" class="inp" type="tel" inputmode="tel" autocomplete="tel" placeholder="77 000 00 00" required></div>
-    <div class="fld"><label for="pw">Mot de passe</label><input id="pw" class="inp" type="password" autocomplete="${reg ? 'new-password' : 'current-password'}" placeholder="${reg ? '6 caractères minimum' : ''}" required></div>
-    ${reg ? `<div class="fld"><label for="pw2">Confirmer le mot de passe</label><input id="pw2" class="inp" type="password" autocomplete="new-password" required></div>` : ''}
+    <div class="fld"><label for="pw">Mot de passe</label><div class="pwbox"><input id="pw" class="inp" type="password" autocomplete="${reg ? 'new-password' : 'current-password'}" placeholder="${reg ? '6 caractères minimum' : ''}" required><button type="button" class="eye" data-eye="pw" aria-label="Afficher le mot de passe">${I.eye}</button></div></div>
+    ${reg ? `<div class="fld"><label for="pw2">Confirmer le mot de passe</label><div class="pwbox"><input id="pw2" class="inp" type="password" autocomplete="new-password" required><button type="button" class="eye" data-eye="pw2" aria-label="Afficher le mot de passe">${I.eye}</button></div></div>` : ''}
     <div id="er"></div>
     <button class="btn gold" id="go">${reg ? 'Créer mon compte' : 'Se connecter'}</button>
     <button type="button" class="btn ghost" id="sw">${reg ? 'J\'ai déjà un compte' : 'Créer un compte'}</button>
     ${reg ? '' : '<a href="#" id="forgot" class="small" style="text-align:center">Mot de passe oublié ?</a>'}
   </form>
+  ${installHtml()}
   <p class="legal">Application indépendante, non affiliée aux Forces de défense et de sécurité.</p></div>`);
   $('#sw').onclick = () => viewLogin(reg ? 'login' : 'register');
+  $$('[data-eye]').forEach(b => b.onclick = () => { const i = $('#' + b.dataset.eye); const show = i.type === 'password'; i.type = show ? 'text' : 'password'; b.innerHTML = show ? I.eyeOff : I.eye; b.setAttribute('aria-label', show ? 'Masquer le mot de passe' : 'Afficher le mot de passe'); });
+  bindInstall();
   const fg = $('#forgot'); if (fg) fg.onclick = e => { e.preventDefault(); forgot(); };
   $('#f').onsubmit = async e => {
     e.preventDefault(); const er = $('#er'); er.innerHTML = '';
@@ -263,9 +286,10 @@ function viewMine() {
     <div class="fld"><label for="cd">Code d'invitation donné par le bureau</label><input id="cd" class="inp" placeholder="Ex. JMB-4821" autocapitalize="characters" required></div>
     <div id="jer"></div><button class="btn gold" id="jb">Rejoindre</button></form>
   <a class="btn ghost" href="#/creer">Créer l'espace de mon amicale</a>
+  ${installHtml()}
   <div class="row small" style="color:#C9C2AC"><span class="f">Connecté : ${esc(S.profile.full_name || '')}</span><button class="btn sm ghost" id="lo" style="color:var(--sand)">Se déconnecter</button></div>
   <p class="legal">Application indépendante, non affiliée aux Forces de défense et de sécurité.</p></div>`);
-  $('#lo').onclick = logout;
+  $('#lo').onclick = logout; bindInstall();
   $('#jf').onsubmit = async e => {
     e.preventDefault(); const b = $('#jb'); busy(b, true);
     try { const id = await rpc('jb_join', { p_code: $('#cd').value }); await loadMine(); location.hash = `#/a/${id}`; }
@@ -523,10 +547,11 @@ function viewCompte() {
     <div class="kv"><span>Rôle dans ${esc(S.a.name)}</span><b>${ROLE[S.me.role]}</b></div><button class="btn ghost" id="ren" style="margin-top:8px">Modifier mon nom</button></section>
   <section class="card"><h3 style="font-size:18px">Une idée, une remarque ?</h3><p class="muted" style="margin:4px 0 10px">Votre avis nous aide à améliorer Jàmbaar. Chaque message est lu.</p><button class="btn gold" id="sug">Envoyer une suggestion</button></section>
   <a class="btn ghost" href="#/">${I.swap} Changer d'amicale</a>
+  ${installHtml()}
   <button class="btn danger" id="lv">Quitter cette amicale</button>
   <button class="btn ghost" id="lo">Se déconnecter</button>
   <p class="small muted" style="text-align:center">Application indépendante, non affiliée aux Forces de défense et de sécurité.</p></main>`);
-  $('#lo').onclick = logout; $('#sug').onclick = suggestForm;
+  $('#lo').onclick = logout; $('#sug').onclick = suggestForm; bindInstall();
   $('#ren').onclick = async () => {
     const v = await askText('Mon nom', 'Prénom et nom', S.profile.full_name); if (!v) return;
     try { await q(sb.from('jb_profiles').update({ full_name: v.slice(0, 80) }).eq('id', S.user.id)); S.profile.full_name = v; toast('Nom mis à jour'); viewCompte(); } catch (e) { toast(errMsg(e)); }
